@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Aria</title>
+    <style>
+        /* 导入好看的字体 */
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Gaegu&display=swap');
+        
+        body {
+            background: linear-gradient(135deg, #a8ede0 0%, #b8e1fc 100%);
+            font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0;
+            padding: 20px;
+        }
+        
+        /* 主卡片 */
+        .card {
+            background: white;
+            border-radius: 30px;
+            padding: 40px;
+            text-align: center;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+            max-width: 500px;
+            transition: transform 0.3s ease;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        
+        /* 第二张小卡片 */
+        .mini-card {
+            background: #f0f9ff;
+            border-radius: 20px;
+            padding: 20px;
+            margin-top: 25px;
+            border-left: 5px solid #4a90e2;
+            font-family: 'Gaegu', cursive;
+            font-size: 1.1em;
+            color: #2c5f8a;
+        }
+        
+        h1 {
+            color: #2c5f8a;
+            font-size: 2em;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+        
+        p {
+            font-size: 1em;
+            line-height: 1.6;
+            color: #444;
+        }
+        
+        button {
+            background: linear-gradient(135deg, #4a90e2, #357abd);
+            color: white;
+            border: none;
+            padding: 12px 28px;
+            border-radius: 40px;
+            font-size: 16px;
+            cursor: pointer;
+            margin: 15px 0;
+            font-family: 'Noto Sans SC', sans-serif;
+            font-weight: 500;
+            transition: all 0.2s ease;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        
+        button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+        }
+        
+        .footer-note {
+            margin-top: 20px;
+            font-size: 0.9em;
+            color: #7f8c8d;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>你好我是kk</h1>
+        <p>祝我的IGCSE历史A*地理A*美术A*化学A*数学A*<br>雅思7.5 SAT1550</p >
+        <button onclick="alert('好运+888')">点击我给kk增加好运</button>
+        
+        <!-- 第二张卡片 -->
+        <div class="mini-card">
+            🌟来自路辰🌟<br>
+            学妹加油！！！
+        </div>
+        
+        <div class="footer-note">
+            朴元彬祝你考试顺利^^
+        </div>
+    </div>
+</body>
+</html>
